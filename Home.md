@@ -92,3 +92,5 @@ El ejemplo anterior muestra el HTML representado por la plantilla de cita, inclu
 <!-- Categories go below this line, please; interwikis go to Wikidata, thank you! -->
 [[Categoría:Wikipedia:Plantillas de formato de texto]]
 }}</includeonly>
+
+[[https://i.postimg.cc/85pbdxPj/Aa.png|miniaturadeimagen|300px|Descripción de la imagen]]
